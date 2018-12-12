@@ -1,0 +1,3 @@
+- Zhang(Naville@Github,@__PAGEZERO on Twitter) started and maintained this project
+- Ouroboros@Github inspired the IDB pass
+- jmpews@Github provided valuable platform-specific insights and ideas

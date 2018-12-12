@@ -1,0 +1,5 @@
+- Compile From Scratch or Download XcodeToolchain From Releases
+- **For Xcode 8-ish or lower,** Install ``resources/Hikari.xcplugin`` to ``/Applications/Xcode.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer/Library/Xcode/Plug-ins/``
+- Under Project Settings. Search for ``Enable Index-While-Building`` Functionality to NO. As mentioned by [obfuscator-llvm/obfuscator/issues/86](https://github.com/obfuscator-llvm/obfuscator/issues/86)
+- EDIT CFLAGS as you wish.
+- In ``Xcode->Toolchains``, select Hikari
