@@ -1,4 +1,4 @@
-The license is split into three parts, depending on your role, role matching is done from top to bottom in the order they are listed below.
+The license is split into three parts, depending on your role. Role matching is done from top to bottom in the order they are listed below.
 
 # ByteDance associates
 ## Definition
