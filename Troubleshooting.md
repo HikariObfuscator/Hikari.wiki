@@ -30,4 +30,25 @@ It's probably less troublesome to port Hikari back to Apple's [SwiftLLVM](https:
 Or alternatively, you could try using [HikariObfuscator/NatsukoiHanabi](https://github.com/HikariObfuscator/NatsukoiHanabi) which injects the obfuscation code into Apple Clang, this is the least stable implementation but it at least works straight out of the box
 
 # AArch64e Support
-Until Apple contributes their AArch64e LLVM backend back to LLVM upstream (Which to my best knowledge is something AAPL has decided to do so but hasn't done it yet), there is little that me (or anyone except ARM engineers) could do to add such support. Your best approach would be using something like [Noctilucence](https://github.com/HikariObfuscator/Noctilucence) to emit the obfuscated LLVM Assembly and reuse Apple Clang to compile it back to object file.
+Until Apple contributes their AArch64e LLVM backend back to LLVM upstream (Which to my best knowledge is something AAPL has decided to do so but hasn't done it yet), there is little that me (or anyone except ARM engineers) could do to add such support. You have two alternative approaches listed below
+
+
+## Noctilucence
+You can use [Noctilucence](https://github.com/HikariObfuscator/Noctilucence) to emit the obfuscated LLVM Assembly and reuse Apple Clang to compile it back to object file.
+
+- Use Hikari's branch that corresponds to your Xcode version (release_60 is the one you are looking for unless you are using some super old Xcode Installation)
+- Follow the guide in [Noctilucence](https://github.com/HikariObfuscator/Noctilucence) to clone that component has well
+- Compile the full tree
+- Compile your project as usual with **FULL BITCODE**
+- Invoke ``Noctilucence -i /PATH/TO/BINARY -o OUTPUT/PATH -dump-ir OTHER_OBFUSCATION_FLAGS``
+- The program might abort due to the lack of AArch64e backend, ignore the crash and find the file ``OUTPUT/PATH.ll``
+- Use Apple Clang to compile and link this file normally, note that you might need to manually setup target triple and SDKRoot and stuff. Google if you dont know how to. The command you are looking for is something like ``clang FLAGS_SETTING_TRIPLES_AND_STUFF -c -o /PATH/TO/COMPILED_OBJECT``
+- Link normally with all the link flags. The output from ``Noctilucence`` that begins with ``Extracted Linker Flags:`` serves as the base for the flags required, just add ``/PATH/TO/COMPILED_OBJECT -o /PATH/TO/LINKED/PRODUCT -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/"
+                         "iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk (or whatever SDKROOT you prefer)``
+- Done
+
+Note that due the version mismatch and many other small obscure issues this approach might fail. Keep reading
+
+## NatsukoiHanabi
+You can use [NatsukoiHanabi](https://github.com/HikariObfuscator/NatsukoiHanabi) which injects Obfuscation into Apple Clang which should in turn provides maximum compatibility although some passes wont be usable, check the README of that repo.
+
