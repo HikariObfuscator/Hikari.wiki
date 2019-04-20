@@ -1,4 +1,4 @@
-**_This only applies to the deprecated develop branch, other branches already contains all dependencies and don't require extra setup._**  
+**_This only applies to the long deprecated develop branch, other branches already contains all dependencies and don't require extra setup._**  
 Hikari is based off LLVM 6.0 SVN, which API changes occasionally.
 Below is a list of SVN Revision IDs used:
 

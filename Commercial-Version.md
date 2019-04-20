@@ -27,3 +27,6 @@ Other than that, for usage scenarios like a DRM verification for your software, 
 
 ## Still want it?
 Send me an email after July 2019 so we can discuss further
+
+## Do I get the source-code of it?
+Not really, as stated before in this documentation and multiple online resources by third-party, knowing the inner workings of an Obfuscator helps the attacker to defeat the obfuscation easier if he/she has the right skillset. While the open-source components of Hikari has been specifically designed to reduce such impact (which is why I decided to open-source them in the first place), some components simply need to remain as private as possible. As such providing source to those components isn't going to benefit anyone because an attacker could just buy the commericial version and use the source-code to defeat some of the Obfuscations

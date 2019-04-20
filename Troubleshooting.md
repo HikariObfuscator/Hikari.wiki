@@ -28,3 +28,6 @@ Apple's Xcode uses a modified LLVM 6.0(~) to speed up build time and stuff. Whil
 It's probably less troublesome to port Hikari back to Apple's [SwiftLLVM](https://github.com/apple/swift), which you can find a simple tutorial on my [blog](https://mayuyu.io/2018/02/13/Porting-Hikari-to-Swift-Clang/), that being said setting the source up for the port is not for the faint hearted and each compilation takes more than three hours.
 
 Or alternatively, you could try using [HikariObfuscator/NatsukoiHanabi](https://github.com/HikariObfuscator/NatsukoiHanabi) which injects the obfuscation code into Apple Clang, this is the least stable implementation but it at least works straight out of the box
+
+# AArch64e Support
+Until Apple contributes their AArch64e LLVM backend back to LLVM upstream (Which to my best knowledge is something AAPL has decided to do so but hasn't done it yet), there is little that me (or anyone except ARM engineers) could do to add such support. Your best approach would be using something like [Noctilucence](https://github.com/HikariObfuscator/Noctilucence) to emit the obfuscated LLVM Assembly and reuse Apple Clang to compile it back to object file.

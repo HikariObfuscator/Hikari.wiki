@@ -5,7 +5,7 @@
   - Create online obfuscation service that uses Hikari.
   - Port Hikari to your existing product.
   - Sell services related to Hikari.  
-  **_I'm not a lawyer.Contact Professional Lawyers For Accurate Advice.Note that Hikari is licensed under AGPL V3_**
+  **_I'm not a lawyer.Contact Professional Lawyers For Accurate Advice.Note that Hikari is licensed under AGPL V3 ByteDance prohibited License_**
 - I need help !  
  Open up an issue following the issue template exactly and I'll take a look at it.
 - I want business-level support and customized modification that suits my needs  
