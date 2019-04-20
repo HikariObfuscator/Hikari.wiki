@@ -1,5 +1,37 @@
-```
+The license is split into three parts, depending on your role, role matching is done from top to bottom in the order they are listed below.
 
+# ByteDance associates
+## Definition
+
+Anyone who has associated with ByteDance and/or its subsidiaries 
+in any way including employment or outsourcing at any past, current, 
+future time point.
+
+## Condition
+You (or your company) is prohibited from directly using, reading any part of the source code/documentation or create any derivative from this piece of software.
+
+# Compiler/Security Engineers
+## Definition
+Anyone who works in compiler/security industry and get paid from an employer or self-hired
+
+## Condition
+Normal AGPLV3 text applies, with exceptions listed below. Plus you need to acknowledge the existence of Hikari's code in your project publically and link back to this documentation.
+
+# Normal User
+## Definition
+Anyone who doesn't fall into the previous two categories
+
+## Condition
+Normal AGPLV3 text applies, with exceptions listed below.
+
+# Exceptions
+The following exceptions only apply to ``Normal User`` and ``Compiler/Security Engineers``.
+
+## Condition
+Any compiled object file/LLVM Internal Representation/Assembly Text is not restricted in any way provided that the aforementioned file doesn't represent any part of Hikari's source code in any way. (TLDR: You can't recompile Hikari and evade the license)
+
+
+```
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
