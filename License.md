@@ -1,4 +1,4 @@
-The license is split into four parts, depending on your role. Role matching is done from top to bottom in the order they are listed below.
+The license is split into four parts, depending on your role. Role matching is done from top to bottom in the order they are listed below. Note that the latest version of the license text always applies instead of the old version. It's your responsibility to occasionally check for license text updates, although the license is highly unlikely to change anymore.
 
 # Whitelisted
 ## Definition
