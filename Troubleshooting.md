@@ -50,5 +50,5 @@ You can use [Noctilucence](https://github.com/HikariObfuscator/Noctilucence) to 
 Note that due the version mismatch and many other small obscure issues this approach might fail. Keep reading
 
 ## NatsukoiHanabi
-You can use [NatsukoiHanabi](https://github.com/HikariObfuscator/NatsukoiHanabi) which injects Obfuscation into Apple Clang which should in turn provides maximum compatibility although some passes wont be usable, check the README of that repo.
+You can use [Hanabi](https://github.com/HikariObfuscator/Hanabi) which injects Obfuscation into Apple Clang which should in turn provides maximum compatibility although some passes wont be usable, check the README of that repo.
 
