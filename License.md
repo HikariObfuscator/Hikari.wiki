@@ -41,7 +41,7 @@ You (or your company) is prohibited from directly using, reading any part of the
 Anyone who works in compiler/security industry and get paid from an employer or self-hired
 
 ## Condition
-Normal AGPLV3 text applies, with exceptions listed below. Plus you need to acknowledge the existence of Hikari's code in your project publically and link back to this documentation.
+Normal AGPLV3 text applies, with exceptions listed below. Plus you need to acknowledge the existence of Hikari's code in your research project/product and link back to this documentation.
 
 # Normal User
 ## Definition
