@@ -31,6 +31,8 @@ The following exceptions only apply to ``Normal User`` and ``Compiler/Security E
 Any compiled object file/LLVM Internal Representation/Assembly Text is not restricted in any way provided that the aforementioned file doesn't represent any part of Hikari's source code in any way. (TLDR: You can't recompile Hikari and evade the license)
 
 
+# Full AGPLV3 License Text
+
 ```
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
