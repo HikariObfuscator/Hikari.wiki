@@ -32,7 +32,7 @@ Any compiled object file/LLVM Internal Representation/Assembly Text is not restr
 
 
 # Full AGPLV3 License Text
-
+TLDR: any other project containing code from Hikari needs to be open source and licensed under AGPLV3 as well, even for web-based obfuscation services. Even if your project doesn't contain any code from Hikari but rather linked to Libraries/Object Files containing code from Hikari, you'll still need to open-source your project under AGPLV3
 ```
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
