@@ -1,4 +1,29 @@
-The license is split into three parts, depending on your role. Role matching is done from top to bottom in the order they are listed below.
+The license is split into four parts, depending on your role. Role matching is done from top to bottom in the order they are listed below.
+
+# Whitelisted
+## Definition
+Projects that the owner of this project have worked on for fulltime and has explicitly granted written whitelist permission.
+
+## Condition
+WTFPL applies as long as name and credit are properly included.
+```
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+                    Version 2, December 2004
+
+ Copyright (C) 2004 Sam Hocevar <sam@hocevar.net>
+
+ Everyone is permitted to copy and distribute verbatim or modified
+ copies of this license document, and changing it is allowed as long
+ as the name is changed.
+
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+  0. You just DO WHAT THE FUCK YOU WANT TO.
+
+```
+
+### WTFPL Full License 
 
 # ByteDance associates
 ## Definition
