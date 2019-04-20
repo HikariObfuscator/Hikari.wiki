@@ -36,22 +36,22 @@ future time point.
 ## Condition
 You (or your company) is prohibited from directly using, reading any part of the source code/documentation or create any derivative from this piece of software.
 
-# Compiler/Security Engineers
+# Compiler/Security Engineers/Researchers
 ## Definition
-Anyone who works in compiler/security industry and get paid from an employer or self-hired
+Anyone who works in compiler/security industry and gets paid from an employer or self-hired
 
 ## Condition
 Normal AGPLV3 text applies, with exceptions listed below. Plus you need to acknowledge the existence of Hikari's code in your research project/product and link back to this documentation.
 
 # Normal User
 ## Definition
-Anyone who doesn't fall into the previous two categories
+Anyone who doesn't fall into the previous categories
 
 ## Condition
 Normal AGPLV3 text applies, with exceptions listed below.
 
 # Exceptions
-The following exceptions only apply to ``Normal User`` and ``Compiler/Security Engineers``.
+The following exceptions don't apply to ``ByteDance associates`` role.
 
 ## Condition
 Any compiled object file/LLVM Internal Representation/Assembly Text is not restricted in any way provided that the aforementioned file doesn't represent any part of Hikari's source code in any way. (TLDR: You can't recompile Hikari and evade the license)
