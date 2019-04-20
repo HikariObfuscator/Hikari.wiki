@@ -6,6 +6,9 @@ Projects that the owner of this project have worked on for fulltime and has expl
 
 ## Condition
 WTFPL applies as long as name and credit are properly included.
+
+### WTFPL Full License 
+
 ```
             DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
                     Version 2, December 2004
@@ -22,8 +25,6 @@ WTFPL applies as long as name and credit are properly included.
   0. You just DO WHAT THE FUCK YOU WANT TO.
 
 ```
-
-### WTFPL Full License 
 
 # ByteDance associates
 ## Definition
