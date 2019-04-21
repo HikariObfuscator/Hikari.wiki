@@ -47,9 +47,11 @@ int func(){
 ```
 I wonder why nobody has ever thought of this implementation. Oh wait, I did!
 Why I didn't do this?
+```
 - Constructing the type for pthread_mutex_t could be very troublesome and error-prone
 - By simply analyzing the assembly, the attacker could obtain a one-to-one mapping for the flag and its corresponding function. Then he/she could just hook ``pthread_mutex_unlock`` and dump out the decrypted strings, then he/she could just write dumped strings back and nop the comparison part, essentially bypassing the whole protection. Genius move!
 - Blindly implementing this could introduce another heavy performance overhead on functions that don't need to be thread-safe. Thus I documented this behaviour and asks the user to manage their own thread safety structure.
+```
 
 - Cross-TU String Reference is handled incorrectly:  
 
