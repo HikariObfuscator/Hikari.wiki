@@ -22,6 +22,34 @@ This is by-design because most users of this project are only targeting Apple pl
 - Parallel Access to StringEncrypted function results in racing condition:  
 
 Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very first beginning
+Our guy also purposed a "solution" using ``pthread`` APIs. Below is his purposed fix.
+```
+bool isDecrypt = 0;
+pthread_mutex_t lock;
+ 
+__attribute__ ((constructor(101)))
+void before(){
+    pthread_mutex_init(&lock, 0);
+}
+ 
+int func(){
+    if(!isDecrypt){
+        pthread_mutex_lock(&lock);
+        if(!isDecrypt){
+            xor_decrypt(data);
+            isDecrypt = 1;
+        }
+        pthread_mutex_unlock(&lock);
+        pthread_mutex_destroy(&lock);
+    }
+    printf(data);
+}
+```
+I wonder why nobody has ever thought of this implementation. Oh wait, I did!
+Why I didn't do this?
+- Constructing the type for pthread_mutex_t could be very troublesome and error-prone
+- By simply analyzing the assembly, the attacker could obtain a one-to-one mapping for the flag and its corresponding function. Then he/she could just hook ``pthread_mutex_unlock`` and dump out the decrypted strings, then he/she could just write dumped strings back and nop the comparison part, essentially bypassing the whole protection. Genius move!
+- Blindly implementing this could introduce another heavy performance overhead on functions that don't need to be thread-safe. Thus I documented this behaviour and asks the user to manage their own thread safety structure.
 
 - Cross-TU String Reference is handled incorrectly:  
 
