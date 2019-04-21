@@ -52,8 +52,11 @@ Why I didn't do this?
 
 - Constructing the type for pthread_mutex_t could be very troublesome and error-prone
 - By simply analyzing the assembly, the attacker could obtain a one-to-one mapping for the flag and its corresponding function. Then he/she could just hook ``pthread_mutex_unlock`` and dump out the decrypted strings, then he/she could just write dumped strings back and nop the comparison part, essentially bypassing the whole protection. Genius move!
-- Blindly implementing this could introduce another heavy performance overhead on functions that don't need to be thread-safe. Thus I documented this behaviour and asks the user to manage their own thread safety structure.
-- Just so you know, your ``__attribute__ ((constructor(101)))`` raises other issues like priority scheduling and the possibility that some backend/target doesn't support this kind of intrinsics
+- Your ``pthread_mutex_lock`` should be placed at the very beginning otherwise the comparison might leads to racing condition too afaik. This leads us to the next issue.
+- Since the function needs to do lock/unlock on every entry, blindly implementing this could introduce another heavy performance overhead on functions that don't need to be thread-safe. Thus I documented this behaviour and asks the user to manage their own thread safety structure.
+- Since the function needs to do lock/unlock on every entry, you really shouldn't be calling ``pthread_mutex_destroy`` for obvious reasons.
+- Your ``__attribute__ ((constructor(101)))`` raises other issues like priority scheduling and the possibility that some backend/target doesn't support this kind of intrinsic
+
 # Cross-TU String Reference is handled incorrectly:  
 
 The following two code snippets won't compile due to original string wiped:
