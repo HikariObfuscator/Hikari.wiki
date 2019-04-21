@@ -74,4 +74,4 @@ char c[10] = {'1', '2', '3', '4', '5'};
 
 - StringEncryption inserts junk code even if the function contains no string references
 
-This probably the only actual bug, congratulations! Although it should be apparent that the actual impact of this bug is approximately zero. 
+This is probably the only actual bug, congratulations! Although it should be apparent that the actual impact of this bug is approximately zero. 
