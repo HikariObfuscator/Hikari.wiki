@@ -19,5 +19,6 @@
   * [StringEncryption](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption)
 * [Commericial/Private Version](https://github.com/HikariObfuscator/Hikari/wiki/Commercial-Version)
 * [License](https://github.com/HikariObfuscator/Hikari/wiki/License)
+* [Known "Bugs"](https://github.com/HikariObfuscator/Hikari/wiki/Known-%22Bugs%22)
 * [Credit](https://github.com/HikariObfuscator/Hikari/wiki/Credit)
 * [FAQ](https://github.com/HikariObfuscator/Hikari/wiki/FAQ)
