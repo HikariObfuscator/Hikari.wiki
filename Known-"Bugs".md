@@ -2,7 +2,7 @@ Every single bug listed below is directly extracted from [@LeadroyaL](https://gi
 
 **My implementation is far from perfect and I'm more than happy to discuss such issues, but calling someone else's DOCUMENTED FEATURE a "very stupid bug" multiple times while can't even provide any reasonable improvement himself is just beyond me**
 
-- Strings are copied on a per-function basis so the following code won't work:
+# Strings are copied on a per-function basis so the following code won't work:
 ```
 #include<stdio.h>
 char hello[] = "HelloWorld!\n";
@@ -17,11 +17,11 @@ return 0;
 }
 ```
 This "very stupid bug"(direct quote from his blog) is [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very beginning. The reason is that not many people will write code like that, and this kind of implementation helps to prevent cases that one dump of the decrypted string broke the encryption on all global references.
-- Flags in ``FunctionCallObfuscate`` uses hard-coded values from host platform and could be wrong in cross-platform environments and could break on non-Apple platforms:   
+# Flags in ``FunctionCallObfuscate`` uses hard-coded values from host platform and could be wrong in cross-platform environments and could break on non-Apple platforms:   
 
 This is by-design because most users of this project are only targeting Apple platform and it's probably stupid to ask for the value from naive users. In the private version, this valve is calculated on-the-fly depending on target triple.
 
-- Parallel Access to StringEncrypted function results in racing condition:  
+# Parallel Access to StringEncrypted function results in racing condition:  
 
 Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very beginning.  
 Our guy also purposed a "solution" using ``pthread`` APIs. Below is his purposed fix.
@@ -49,13 +49,12 @@ int func(){
 ```
 I wonder why nobody has ever thought of this implementation. Oh wait, I did!
 Why I didn't do this?
-```
+
 - Constructing the type for pthread_mutex_t could be very troublesome and error-prone
 - By simply analyzing the assembly, the attacker could obtain a one-to-one mapping for the flag and its corresponding function. Then he/she could just hook ``pthread_mutex_unlock`` and dump out the decrypted strings, then he/she could just write dumped strings back and nop the comparison part, essentially bypassing the whole protection. Genius move!
 - Blindly implementing this could introduce another heavy performance overhead on functions that don't need to be thread-safe. Thus I documented this behaviour and asks the user to manage their own thread safety structure.
-```
-
-- Cross-TU String Reference is handled incorrectly:  
+- Also, hey genius you really shouldn't call ``pthread_mutex_destroy`` at the end, imaging the function is called again : )
+# Cross-TU String Reference is handled incorrectly:  
 
 The following two code snippets won't compile due to original string wiped:
 ```
@@ -73,7 +72,7 @@ char c[10] = {'1', '2', '3', '4', '5'};
 ```
 Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very beginning.
 
-- StringEncryption inserts junk code even if the function contains no string references
+# StringEncryption inserts junk code even if the function contains no string references
 
 This is probably the only actual bug, congratulations! Although it should be apparent that the actual impact of this bug is approximately zero. 
 
