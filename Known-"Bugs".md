@@ -1,5 +1,7 @@
 Every single bug listed below is directly extracted from [@LeadroyaL](https://github.com/LeadroyaL) 's blog
 
+**My implementation is far from perfect and I'm more than happy to discuss such issue, but calling someone else's DOCUMENTED FEATURE a "very stupid bug" while cant even provide any reasonable improvement himself is just beyond me**
+
 - Strings are copied on a per-function basis so the following code won't work:
 ```
 #include<stdio.h>
