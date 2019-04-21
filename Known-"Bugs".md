@@ -21,7 +21,7 @@ This is by-design because most users of this project are only targeting Apple pl
 
 - Parallel Access to StringEncrypted function results in racing condition:  
 
-Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very first beginning
+Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very first beginning.  
 Our guy also purposed a "solution" using ``pthread`` APIs. Below is his purposed fix.
 ```
 bool isDecrypt = 0;
