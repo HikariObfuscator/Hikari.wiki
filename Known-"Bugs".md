@@ -71,6 +71,7 @@ int main() {
  
 char c[10] = {'1', '2', '3', '4', '5'};
 ```
+Also [documented](https://github.com/HikariObfuscator/Hikari/wiki/StringEncryption) since the very beginning.
 
 - StringEncryption inserts junk code even if the function contains no string references
 
