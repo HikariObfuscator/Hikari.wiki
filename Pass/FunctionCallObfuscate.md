@@ -4,7 +4,7 @@
   By default configuration is loaded from ``~/Hikari/SymbolConfig.json``
 # Options
   - ``-fcoconfig=PATH`` Override the path used to load ``SymbolConfig.json``
-  - ``-fco_flag=VALUE`` Override the value of ``RTLD_GLOBAL|RTLD_NOW`` on your platform. If you are targeting macOS/Android then the correct value is automatically applied
+  - ``-fco_flag=VALUE`` Override the value of ``RTLD_GLOBAL|RTLD_NOW`` on your platform. If you are targeting Darwin/Android then the correct value is automatically applied
 
 # Warning
 
