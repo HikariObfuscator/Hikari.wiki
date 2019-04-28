@@ -1,8 +1,8 @@
 The following flags are supported  
 
-- ``-enable-bcfobf`` Enable BogusControlFlow  
-- ``-enable-cffobf`` Enable Flattening  
-- ``-enable-splitobf`` Enable BasicBlockSpliting  
+- ``-enable-bcfobf`` Enable Bogus Control Flow  
+- ``-enable-cffobf`` Enable Control Flow Flattening  
+- ``-enable-splitobf`` Enable Basic Block Spliting  
 - ``-enable-subobf`` Enable Instruction Substitution  
 - ``-enable-acdobf`` Enable AntiClassDump Mechanisms  
 - ``-enable-indibran`` Enable Register-Based Indirect Branching
