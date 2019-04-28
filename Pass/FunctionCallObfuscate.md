@@ -7,6 +7,13 @@
   - ``-fco_flag=VALUE`` Override the value of ``RTLD_GLOBAL|RTLD_NOW`` on your platform. If you are targeting macOS/Android then the correct value is automatically applied
 
 # Warning
-  On Darwin Platform , ``__DARWIN_ALIAS_C`` mess up symbols in LLVM IR.  
+
+## Darwin
+  ``__DARWIN_ALIAS_C`` mess up symbols in LLVM IR.  
   For example ``open`` might has symbol name ``\0x01_open$UNIX2003``.In which case corresponding json config would be ``{"\0x01_open$UNIX2003":"open"}``  
   You should dump IR with ``-S -emit-llvm`` and build ``fcoconfig`` accordingly  
+
+## Windows
+  You need to provide your own implementation of ``dlsym`` and ``dlopen`` by either statically embedding them in your code or linked as a separate library. Note that the return value of ``dlopen`` is not actually used outside of ``dlsym`` so you can pass any value as a placeholder.
+
+
