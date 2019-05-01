@@ -1,3 +1,6 @@
+# Apple Developers
+If you are targeting Apple platforms on macOS, it's strongly advised to use [Hanabi](https://github.com/HikariObfuscator/Hanabi) which injects into Apple Clang instead of compiling the full toolchain. This methods takes way shorter time to build (~5 Minutes) and introduces way less compatibility issues
+
 # Pre-built binaries
 
 Occasionally, I would create Releases from the master branch. You could use those if you are using macOS.Just download the latest release and extract Hikari.xctoolchain to `~/Library/Developer/Toolchains/`
@@ -67,4 +70,3 @@ git clone --recursive -b release_80 https://github.com/HikariObfuscator/Hikari.g
 You can either use a UNIX-Like environment like MinGW / Cygwin (Based upon community feedback. I personally have zero success building LLVM on Windows, even with official LLVM release tarballs.), or just edit ``lib/Transforms/Obfuscation/FunctionCallObfuscate.cpp ``,  remove ``#include <dlfcn.h>`` and then clean up all function bodies in this file, add ``return false`` if required. Since that thing isn't supported on Windows anyway and I have no plan to adding support for Windows to that Obfuscation Pass.
 
 Plus, even if you managed to get things working, there is a chance that the LLVM Frontend Clang won't accept your code (Google ``MSVC nonstandard behaviour ``), so if you are using some non-standard compatible code, you might as well fall back to alternative solutions on Windows
-
