@@ -10,6 +10,7 @@
 - Syscall Lowering
 - Function Splitting
 - Anti Runtime Hook
+- Since Aug 2018 I’ve had measures in place in case someday there is a script to deobfuscate the naive open-source implementation of IndirectBranching because I’m fully aware it’s going to be easy. With IDA 7.3 released, that day is today. Commercial version has hardened implementation to prevent such analysis.
 - Other features
 - And many bug fixes
 
