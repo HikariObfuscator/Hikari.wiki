@@ -1,21 +1,23 @@
 # Extra Features
 - GlobalVariable Reference Obfuscation
 - Target Jump Address in IndirectBranch Obfuscation
-- Anti Disassembler on Certain Archs
 - Constant Encryption
 - Code Integrity Protection(aka Anti InlineHook,Anti Patching)(Currently supports iOS/macOS only)
-- Swift 4.1 Support
 - Support all terminators in Flattening, open-source version simply skips the whole function if it contains unsupported instruction
-- Virtualization
-- Syscall Lowering
 - Function Splitting
 - Anti Runtime Hook
-- Since Aug 2018 I’ve had measures in place in case someday there is a script to deobfuscate the naive open-source implementation of IndirectBranching because I’m fully aware it’s going to be easy. With IDA 7.3 released, that day is today. Commercial version has hardened implementation to prevent such analysis.
 - Other features
 - And many bug fixes
 
 # Work In Progress Features in Commercial Version
 - C++ RTTI Obfuscation
+- Syscall Lowering
+
+# Experimental Features
+These are the features that already works, but needs more work to improve compatibility and reduce bugs
+- Virtualization
+- Swift Support
+- ~~Anti Disassembler on Certain Archs~~ Deprecated due to the abused disassembler bug has been fixed
 
 # But where do I buy it
 As much as I'd love to profit a few thousand dollars a year from each user, you probably shouldn't. The open-source version is more than enough to defeat 99% of the script kiddies and hackers out there. The only cases you actually need the private version are:
