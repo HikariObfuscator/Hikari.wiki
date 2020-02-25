@@ -9,5 +9,4 @@ Pass ``-mllvm -enable-strcry`` to enable. **Unlike Armariris** , we provide supp
 - We clean-up uses and erase the original GV if it's no longer used
 
 ## Note
-- ~~Atomic Status Loading/Saving is guaranteed through explicitly mark corresponding ``LoadInst``/``StoreInst`` with ``Acquire``/``Release`` flag. While this shouldn't be an issue on most targets and their corresponding LLVM Backends, it's completely possible that some obscure backend/target doesn't support hardware level locking and thus introduce racing condition. In that case you might need to add your own locking/unlocking code. Again, this is not gonna happen on major targets I'm aware of.~~
-- StringEncryption Protected Function's first entry is **NOT THREAD SAFE!**
+- StringEncryption Protected Function's first entry is **NOT THREAD SAFE!** See [#80](https://github.com/HikariObfuscator/Hikari/issues/80) for a detailed write-up in case you think you've come up with some clever implementation to work around this issue
