@@ -57,7 +57,8 @@ git clone --recursive -b release_80 https://github.com/HikariObfuscator/Hikari.g
 
 - ```CMake Error at tools/xcode-toolchain/CMakeLists.txt:80 (message): Could not identify toolchain dir```
  Make sure you have Xcode installed and ``xcode-select -p`` points to ``/Applications/Xcode.app/Contents/Developer`` instead of the standalone macOS Toolchain
-
+- ```Error messages related to debugserver or lldb```: Remove ``tools/lldb`` and re-run cmake and remaining steps
+ 
 
 ## Building on Unix
 Most parts are the same, you just remove all the commands related to Xcode
