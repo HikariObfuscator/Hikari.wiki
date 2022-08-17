@@ -11,15 +11,6 @@ Projects that the owner of this project have worked on for fulltime and has expl
 
 ## Condition
 The project is whitelisted from open-sourcing its components and can use the compiled executable/library containing code from Hikari in any way as the project owner wishes. However, this whitelist doesn't extend to users outside of the given organization. If the aforementioned project went open-source, this license still applies to corresponding components from Hikari and outside users dont' fall into ``Whitelisted`` category.
-# ByteDance associates
-## Definition
-
-Anyone who has associated with ByteDance and/or its subsidiaries 
-in any way including employment or outsourcing at any past, current, 
-future time point.
-
-## Condition
-You (or your company) is prohibited from directly using, reading any part of the source code/documentation or create any derivative from this piece of software.
 
 # Compiler/Security Engineers/Researchers
 ## Definition
