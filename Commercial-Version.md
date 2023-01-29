@@ -1,3 +1,9 @@
+# Status
+Commercial Version has never been sold for now, and due to NDA reasons, I'll unlikely sell it publicly in the future.
+If you know a middleman that I personally know and trust, we can talk in private.
+
+
+Everything below is outdated has hasn't been updated since 2020
 # Extra Features
 - GlobalVariable Reference Obfuscation
 - Target Jump Address in IndirectBranch Obfuscation
