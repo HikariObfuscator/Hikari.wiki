@@ -1,9 +1,6 @@
 # Storytime
-A few months after Hikari's initial formal public release (It was a small toy project under my personal GitHub account initially), two employees at a company that I don't know its name and is definitely not related to any company listed elsewhere in this project, despite only knowing iOS Application development and selling books about how to install Xcode on Weibo beforehand, decided to start their own "Application Security" Team which includes developing their supposed to be original custom LLVM Obfuscator. Soon, their flagship app which focuses on social networking based on short videos begins to use their supposedly "in-house" LLVM Obfuscation solution which happens to generate very similar code to Hikari, for example, it has Obfuscation passes like ``IndirectBranch`` as well which is something that first designed and implemented publically by Hikari. Remember, the two (or more) employees have ZERO LLVM background beforehand. This plus the timing of their integration and the fact that one of the employees have starred this project and has been following this project since its very beginning, you are free to draw your own conclusions from the aforementioned statements. Let's all step back and admire how lucky they are to have the same idea as me and how they are so genius that they learnt the whole LLVM suite in a few months (or weeks? I don't really remember), as well as how every single employee in the aforementioned company is so smart and how great minds think alike
-
-
 # License Structure
-The license is split into four parts, depending on your role. Role matching is done from top to bottom in the order they are listed below. Note that the latest version of the license text always applies instead of the old version. It's your responsibility to occasionally check for license text updates, although the license is highly unlikely to change anymore.
+The license is split into three parts, depending on your role. Role matching is done from top to bottom in the order they are listed below. Note that the latest version of the license text always applies instead of the old version. It's your responsibility to occasionally check for license text updates, although the license is highly unlikely to change anymore.
 
 # Whitelisted
 ## Definition
@@ -25,9 +22,6 @@ Anyone who doesn't fall into the previous categories
 
 ## Condition
 Normal AGPLV3 text applies, with exceptions listed below.
-
-# Exceptions
-The following exceptions don't apply to ``ByteDance associates`` role.
 
 ## Condition
 Any compiled object file/LLVM Internal Representation/Assembly Text is not restricted in any way provided that the aforementioned file doesn't represent any part of Hikari's source code in any way. (TLDR: You can't recompile Hikari and evade the license)
